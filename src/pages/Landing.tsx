@@ -29,12 +29,12 @@ const cn = (...classes: (string | undefined | null | false)[]) =>
   classes.filter(Boolean).join(" ");
 
 const images = {
-  beforeRing: "/src/assets/images/before-ring.jpg",
-  afterRing: "/src/assets/images/after-ring.jpg",
-  beforeNecklace: "/src/assets/images/before-necklace.jpg",
-  afterNecklace: "/src/assets/images/after-necklace.jpg",
-  beforeEarrings: "/src/assets/images/before-earrings.jpg",
-  afterEarrings: "/src/assets/images/after-earrings.jpg",
+  beforeRing: "/assets/images/before-ring.jpg",
+  afterRing: "/assets/images/after-ring.jpg",
+  beforeNecklace: "/assets/images/before-necklace.jpg",
+  afterNecklace: "/assets/images/after-necklace.jpg",
+  beforeEarrings: "/assets/images/before-earrings.jpg",
+  afterEarrings: "/assets/images/after-earrings.jpg",
 };
 
 function formatINR(v: number) {
@@ -127,7 +127,7 @@ function JewelCompareCard({
 
         <div
           ref={wrapRef}
-          className="relative aspect-[4/5] bg-muted/20 select-none touch-none cursor-ew-resize overflow-hidden"
+          className="relative aspect-4/5 bg-muted/20 select-none touch-none cursor-ew-resize overflow-hidden"
           onPointerDown={(e) => {
             (e.currentTarget as HTMLDivElement).setPointerCapture(e.pointerId);
             setFromClientX(e.clientX);
@@ -152,12 +152,12 @@ function JewelCompareCard({
               src={item.beforeImg}
               alt="Original photo"
               loading="lazy"
-              className="absolute inset-0 h-full w-full object-cover grayscale-[15%] contrast-[0.95]"
+              className="absolute inset-0 h-full w-full object-cover grayscale-15 contrast-[0.95]"
             />
           </div>
 
           <div
-            className="absolute top-0 bottom-0 w-[2px] bg-white/90 shadow-[0_0_15px_rgba(0,0,0,0.6)] z-20 cursor-ew-resize"
+            className="absolute top-0 bottom-0 w-0.5 bg-white/90 shadow-[0_0_15px_rgba(0,0,0,0.6)] z-20 cursor-ew-resize"
             style={{ left: `${pos}%` }}
             aria-hidden="true"
           >
@@ -567,7 +567,7 @@ export default function Landing() {
                     </div>
                   </div>
                   <div className="p-3 md:p-4 grid grid-cols-2 gap-3 md:gap-4 bg-background/40 rounded-b-[1.25rem] sm:rounded-b-[1.5rem] md:rounded-b-3xl">
-                    <div className="relative rounded-xl md:rounded-2xl overflow-hidden bg-muted aspect-[3/4] shadow-inner">
+                    <div className="relative rounded-xl md:rounded-2xl overflow-hidden bg-muted aspect-3/4 shadow-inner">
                       <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 md:top-4 md:left-4 z-10 px-2 py-1 sm:px-2.5 sm:py-1 md:px-3 md:py-1.5 rounded-lg bg-black/70 backdrop-blur-md text-white text-[8px] sm:text-[9px] md:text-[10px] font-black uppercase tracking-widest border border-white/10">
                         Before
                       </div>
@@ -577,7 +577,7 @@ export default function Landing() {
                         className="w-full h-full object-cover"
                       />
                     </div>
-                    <div className="relative rounded-xl md:rounded-2xl overflow-hidden bg-primary/5 border border-primary/30 aspect-[3/4] shadow-lg">
+                    <div className="relative rounded-xl md:rounded-2xl overflow-hidden bg-primary/5 border border-primary/30 aspect-3/4 shadow-lg">
                       <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 md:top-4 md:left-4 z-10 px-2 py-1 sm:px-2.5 sm:py-1 md:px-3 md:py-1.5 rounded-lg gradient-gold text-primary-foreground text-[8px] sm:text-[9px] md:text-[10px] font-black uppercase tracking-widest shadow-md">
                         After • AI
                       </div>
@@ -682,7 +682,7 @@ export default function Landing() {
             </div>
 
             <div className="mt-10 sm:mt-16 md:mt-20 relative grid md:grid-cols-3 gap-5 sm:gap-6 md:gap-8">
-              <div className="hidden md:block absolute top-[4.5rem] left-[16.5%] right-[16.5%] h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
+              <div className="hidden md:block absolute top-18 left-[16.5%] right-[16.5%] h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
 
               {[
                 {
@@ -908,13 +908,13 @@ export default function Landing() {
           className="w-full py-14 sm:py-20 md:py-24 relative overflow-hidden"
         >
           <div className="absolute inset-0 bg-primary/5 border-t border-primary/10 backdrop-blur-sm pointer-events-none" />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[350px] sm:w-[600px] md:w-[800px] h-[350px] sm:h-[600px] md:h-[800px] bg-primary/10 rounded-full blur-[80px] sm:blur-[100px] md:blur-[120px] pointer-events-none" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-87.5 sm:w-150 md:w-200 h-87.5 sm:h-150 md:h-200 bg-primary/10 rounded-full blur-[80px] sm:blur-[100px] md:blur-[120px] pointer-events-none" />
 
           <div className="max-w-4xl mx-auto px-4 sm:px-5 md:px-6 relative z-20">
             <div className="text-center mb-8 sm:mb-16">
               <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-black text-foreground tracking-tighter leading-tight drop-shadow-md">
                 Secure your spot. <br className="hidden sm:block" /> Be the top
-                500.
+                51.
               </h2>
               <p className="mt-4 md:mt-6 text-[15px] sm:text-lg md:text-xl text-muted-foreground font-medium max-w-2xl mx-auto leading-relaxed">
                 Drop your details below. We are personally onboarding founding
@@ -1083,7 +1083,7 @@ export default function Landing() {
                 <div className="grid sm:grid-cols-2 gap-3.5 sm:gap-4 md:gap-5">
                   {[
                     { label: "I'd like a personal live demo", name: "is_demo" },
-                    { label: "Lock in Early Bird Discount", name: "discount" },
+                    { label: "Lock in Early Bird 51% Discount", name: "discount" },
                   ].map((checkbox) => (
                     <label
                       key={checkbox.name}
